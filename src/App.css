@@ -1,0 +1,81 @@
+body {
+  background: #121212;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.add-task {
+  padding: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.add-task input {
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  flex: 1;
+}
+
+.add-task button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  background: #4f9dff;
+  color: white;
+  cursor: pointer;
+}
+
+.board {
+  display: flex;
+  gap: 16px;
+  padding: 0 20px 20px;
+}
+
+.column {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 12px;
+  width: 250px;
+}
+
+.column h2 {
+  color: white;
+  font-size: 18px;
+}
+
+.card {
+  background: #2a2a2a;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+  color: white;
+}
+
+.card-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.card-actions button {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.priority-high {
+  border-left: 4px solid #ff5555;
+}
+
+.priority-medium {
+  border-left: 4px solid #ffb84f;
+}
+
+.priority-low {
+  border-left: 4px solid #4fdc6b;
+}
